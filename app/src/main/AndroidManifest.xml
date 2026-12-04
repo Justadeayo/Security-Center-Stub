@@ -3,7 +3,7 @@
 
     <application android:label="Security Center Stub" android:hasCode="true">
         <activity
-            android:name=".stub.PermissionDeclareStub"
+            android:name="com.miui.securitycenter.stub.PermissionDeclareStub"
             android:exported="true"
             android:theme="@android:style/Theme.NoDisplay"
             android:excludeFromRecents="true">
